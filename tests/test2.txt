@@ -1,0 +1,3 @@
+Bonjour Huffman 2026!
+Test avec espaces.
+ABAABUOPC172393

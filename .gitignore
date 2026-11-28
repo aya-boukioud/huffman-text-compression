@@ -1,0 +1,24 @@
+# Compiled executables
+Huffman.exe
+test_robustesse.exe
+Huffman
+test_robustesse
+
+# Object files
+*.o
+*.obj
+
+# Generated compression files
+compressed.bin
+decompressed.txt
+
+# Debug files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/

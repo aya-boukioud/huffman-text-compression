@@ -1,0 +1,6 @@
+La compression Huffman est un algorithme de compression sans perte.
+Elle utilise les frequences des caracteres pour construire un arbre binaire.
+Les caracteres les plus frequents obtiennent des codes plus courts.
+Les caracteres les moins frequents obtiennent des codes plus longs.
+La compression permet de reduire la taille des donnees.
+La decompression permet de retrouver le texte original.
